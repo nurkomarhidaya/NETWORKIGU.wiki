@@ -23,6 +23,8 @@ add action=add-src-to-address-list address-list=ssh_stage1 \
     dst-port=22 protocol=tcp
 add action=return chain=ssh-check comment="Akhir SSH Rules" disabled=no
 
+
+
 ### Telnet Brute Force
 /ip firewall filter
 add action=passthrough chain=tcp comment="Telnet brute forcers" disabled=no dst-port=23 protocol=tcp
