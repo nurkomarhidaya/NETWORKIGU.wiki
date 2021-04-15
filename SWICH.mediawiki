@@ -1,9 +1,10 @@
-CORE>en
-CORE#conf ter
-CORE#conf terminal 
-Enter configuration commands, one per line.  End with CNTL/Z.
-CORE(config)#do sh run
-Building configuration...
+!
+ CORE>en
+ CORE#conf ter
+ CORE#conf terminal 
+ Enter configuration commands, one per line.  End with CNTL/Z.
+ CORE(config)#do sh run
+ Building configuration...
 
 Current configuration : 2328 bytes
 !
