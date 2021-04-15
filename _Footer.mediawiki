@@ -7,6 +7,8 @@
 
 Mengaktifkan Eth
  Router(config-if)#no shutdown
+ Router#copy running-config startup-config 
+ Router#write
 
 CISCO-252
  hostname "CISCO-252"
