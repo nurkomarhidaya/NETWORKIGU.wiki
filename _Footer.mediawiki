@@ -6,7 +6,7 @@
  CORE-ISR4321(config)#do sh run
 
 Mengaktifkan Eth
- Router(config-if)#no shutdown
+Router(config-if)#no shutdown
 
 CISCO-252
  hostname "CISCO-252"
