@@ -1,0 +1,13 @@
+ CORE-ISR4321>en
+ CORE-ISR4321#conf ter
+ CORE-ISR4321#conf terminal 
+ Enter configuration commands, one per line.  End with CNTL/Z.
+ CORE-ISR4321(config)#
+ CORE-ISR4321(config)#do sh run
+
+ !
+ hostname "CISCO-252"
+ management vlan ip-address 192.168.11.252 mask 255.255.255.0
+ ------------------------------------
+ # int range gi1-20
+ # switchport trunk allowed vlan add 2,10
