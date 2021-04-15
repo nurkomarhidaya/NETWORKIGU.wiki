@@ -1,1 +1,1 @@
-https://www.netacad.com_link1
+https://www.netacad.com
