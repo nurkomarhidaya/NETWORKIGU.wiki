@@ -8,7 +8,7 @@
 Mengaktifkan Eth
  Router(config-if)#no shutdown
 
- !
+CISCO-252
  hostname "CISCO-252"
  management vlan ip-address 192.168.11.252 mask 255.255.255.0
  ------------------------------------
