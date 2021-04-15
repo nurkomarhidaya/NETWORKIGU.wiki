@@ -9,6 +9,10 @@ Mengaktifkan Eth
  Router(config-if)#no shutdown
  Router#copy running-config startup-config 
  Router#write
+Trunking Swich
+ Switch(config)#interface range FastEthernet0/1-2
+ Switch(config-if-range)#switchport trunk native vlan 99
+ Switch(config-if-range)#switchport mode trunk 
 
 CISCO-252
  hostname "CISCO-252"
