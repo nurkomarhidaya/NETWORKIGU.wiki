@@ -5,6 +5,9 @@
  CORE-ISR4321(config)#
  CORE-ISR4321(config)#do sh run
 
+Mengaktifkan Eth
+ Router(config-if)#no shutdown
+
  !
  hostname "CISCO-252"
  management vlan ip-address 192.168.11.252 mask 255.255.255.0
