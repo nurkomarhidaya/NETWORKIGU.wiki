@@ -5,7 +5,6 @@ SWITCH Configuration
  Enter configuration commands, one per line.  End with CNTL/Z.
  CORE(config)#do sh run
  Building configuration...
-
  Current configuration : 2328 bytes
  !
  version 12.2
