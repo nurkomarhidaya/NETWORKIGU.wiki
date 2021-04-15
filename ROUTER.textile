@@ -11,9 +11,6 @@ no service password-encryption
 !
 hostname CORE-ISR4321
 !
-!
-!
-!
 ip dhcp excluded-address 192.168.1.1 192.168.1.10
 ip dhcp excluded-address 192.168.3.1 192.168.3.10
 ip dhcp excluded-address 192.168.9.1 192.168.9.10
@@ -52,21 +49,7 @@ no ip cef
 no ipv6 cef
 !
 !
-!
-!
-!
-!
-!
-!
-!
-!
-!
-!
 spanning-tree mode pvst
-!
-!
-!
-!
 !
 !
 interface GigabitEthernet0/0/0
@@ -117,19 +100,11 @@ ip classless
 ip flow-export version 9
 !
 !
-!
-!
-!
-!
-!
-!
 line con 0
 !
 line aux 0
 !
 line vty 0 4
  login
-!
-!
 !
 end
