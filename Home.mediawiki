@@ -9,7 +9,6 @@ CISCO SG220
  ------------
  User and  Passwd
  cisco : Admin123
-
  !
  hostname "CISCO-252"
  management vlan ip-address 192.168.11.252 mask 255.255.255.0
@@ -17,7 +16,6 @@ CISCO SG220
  # int range gi1-20
  # switchport trunk allowed vlan add 2,10
  ---------------------------------------
-
  interface gi21
  switchport trunk allowed vlan add 2,10
  !
