@@ -1,4 +1,4 @@
-!
+SWITCH Configuration
  CORE>en
  CORE#conf ter
  CORE#conf terminal 
@@ -132,7 +132,7 @@
  !
  end
 
-CORE CONFIG
+DO SH VLAN
  CORE(config)#
  ---- -------------------------------- --------- -------------------------------
  CORE(config)#do sh vlan
