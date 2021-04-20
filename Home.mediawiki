@@ -23,6 +23,32 @@ Materi kursus ini akan membantu Anda mengembangkan keterampilan yang diperlukan 
 
 Doload Trace.8.0 (https://www.netacad.com/portal//resources/packet-tracer)
 
+Pelajari lebih lanjut tentang cara menggunakan Packet Tracer
+
+Pengantar Packet Tracer adalah kursus 10 jam yang mencakup jaringan langsung dan aktivitas & lab IoT dengan kuis bab dan penilaian akhir yang memberi Anda kemungkinan untuk mendapatkan lencana digital.
+
+Setiap orang dapat mendaftar ke Pengantar Pelacak Paket mandiri.
+Packet Tracer adalah alat pembelajaran penting yang digunakan untuk aktivitas dan penilaian dalam kursus Cisco Networking Academy berikut:
+
+ Pengantar Packet Tracer
+ Pengantar IoT
+ Dasar-dasar IoT: Menghubungkan Berbagai Hal
+ Dasar-dasar IoT: Keamanan IoT
+ IT Essentials
+ Networking Essentials
+ CCNA: Pengantar Jaringan
+ CCNA: Switching, Routing, dan Wireless Essentials
+ CCNA: Jaringan Perusahaan, Keamanan, dan Otomatisasi
+ CCNP Enterprise: Jaringan Inti
+ CCNP Enterprise: Perutean Lanjutan
+ Dasar-dasar Keamanan Siber
+ CyberOps Associate
+ Keamanan CCNA
+ DevNet Associate
+
+
+
+
 CISCO SG220
  Default ip : 192.168.1.254 ( 192.168.11.254 ) Meja
  Default ip : 192.168.1.254 ( 192.168.11.253 ) R Server
