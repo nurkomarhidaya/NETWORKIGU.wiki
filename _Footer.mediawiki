@@ -1,4 +1,29 @@
- CORE-ISR4321>en
+CISCO SG220
+ Default ip : 192.168.1.254 ( 192.168.11.254 ) Meja
+ Default ip : 192.168.1.254 ( 192.168.11.253 ) R Server
+ Default ip : 192.168.1.254 ( 192.168.11.252 ) Meja
+ ----------
+ Aktifkan SSH 
+ ------------
+ User and  Passwd
+ cisco : Admin123
+ !
+ hostname "CISCO-252"
+ management vlan ip-address 192.168.11.252 mask 255.255.255.0
+ ------------------------------------
+ # int range gi1-20
+ # switchport trunk allowed vlan add 2,10
+ ---------------------------------------
+ interface gi21
+ switchport trunk allowed vlan add 2,10
+ !
+ interface gi22
+ switchport trunk allowed vlan add 2,10
+ !
+ interface gi23
+ switchport trunk allowed vlan add 2,9-11,100
+------------------------- 
+CORE-ISR4321>en
  CORE-ISR4321#conf ter
  CORE-ISR4321#conf terminal 
  Enter configuration commands, one per line.  End with CNTL/Z.
