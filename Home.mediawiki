@@ -21,7 +21,7 @@ Materi kursus ini akan membantu Anda mengembangkan keterampilan yang diperlukan 
 - Pecahkan masalah konektivitas di jaringan kecil.
 - Terakhir diubah: Senin, 10 Desember 2018, 17.07
 
-Doload Trace.8.0
+Doload Trace.8.0 (https://www.netacad.com/portal//resources/packet-tracer)
 
 CISCO SG220
  Default ip : 192.168.1.254 ( 192.168.11.254 ) Meja
