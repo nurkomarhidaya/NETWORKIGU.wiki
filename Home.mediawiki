@@ -25,9 +25,8 @@ Doload Trace.8.0 (https://www.netacad.com/portal//resources/packet-tracer)
 
 Pelajari lebih lanjut tentang cara menggunakan Packet Tracer
 
-Pengantar Packet Tracer adalah kursus 10 jam yang mencakup jaringan langsung dan aktivitas & lab IoT dengan kuis bab dan penilaian akhir yang memberi Anda kemungkinan untuk mendapatkan lencana digital.
+Pengantar Packet Tracer adalah kursus 10 jam yang mencakup jaringan langsung dan aktivitas & lab IoT dengan kuis bab dan penilaian akhir yang memberi Anda kemungkinan untuk mendapatkan lencana digital. Setiap orang dapat mendaftar ke Pengantar Pelacak Paket mandiri.
 
-Setiap orang dapat mendaftar ke Pengantar Pelacak Paket mandiri.
 Packet Tracer adalah alat pembelajaran penting yang digunakan untuk aktivitas dan penilaian dalam kursus Cisco Networking Academy berikut:
 
  Pengantar Packet Tracer
@@ -45,31 +44,3 @@ Packet Tracer adalah alat pembelajaran penting yang digunakan untuk aktivitas da
  CyberOps Associate
  Keamanan CCNA
  DevNet Associate
-
-
-
-
-CISCO SG220
- Default ip : 192.168.1.254 ( 192.168.11.254 ) Meja
- Default ip : 192.168.1.254 ( 192.168.11.253 ) R Server
- Default ip : 192.168.1.254 ( 192.168.11.252 ) Meja
- ----------
- Aktifkan SSH 
- ------------
- User and  Passwd
- cisco : Admin123
- !
- hostname "CISCO-252"
- management vlan ip-address 192.168.11.252 mask 255.255.255.0
- ------------------------------------
- # int range gi1-20
- # switchport trunk allowed vlan add 2,10
- ---------------------------------------
- interface gi21
- switchport trunk allowed vlan add 2,10
- !
- interface gi22
- switchport trunk allowed vlan add 2,10
- !
- interface gi23
- switchport trunk allowed vlan add 2,9-11,100
