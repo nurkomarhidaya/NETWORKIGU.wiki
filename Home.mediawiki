@@ -1,3 +1,26 @@
+Selamat datang di kursus Pengantar Jaringan (ITN). Kursus ini memperkenalkan arsitektur, struktur, fungsi, komponen, dan model Internet dan jaringan komputer lainnya. Prinsip dan struktur pengalamatan IP dan dasar-dasar konsep Ethernet, media, dan operasi diperkenalkan untuk memberikan landasan bagi kurikulum. Di akhir kursus, siswa akan dapat membangun jaringan area lokal (LAN) sederhana, melakukan konfigurasi dasar untuk router dan sakelar, dan mengimplementasikan skema pengalamatan IP.
+
+Materi kursus ini akan membantu Anda mengembangkan keterampilan yang diperlukan untuk melakukan hal berikut:
+
+- Jelaskan kemajuan dalam teknologi jaringan modern.
+- Menerapkan pengaturan awal termasuk kata sandi, pengalamatan IP, dan parameter gateway default pada sakelar jaringan dan perangkat akhir.
+- Jelaskan bagaimana protokol jaringan memungkinkan perangkat mengakses sumber daya jaringan lokal dan jarak jauh.
+- Jelaskan bagaimana protokol lapisan fisik, layanan, dan media jaringan mendukung komunikasi di seluruh jaringan data.
+- Hitung angka antara sistem desimal, biner, dan heksadesimal.
+- Jelaskan bagaimana kontrol akses media di lapisan data link mendukung komunikasi lintas jaringan.
+- Jelaskan bagaimana Ethernet beroperasi dalam jaringan yang diaktifkan.
+- Jelaskan bagaimana router menggunakan protokol dan layanan lapisan jaringan untuk mengaktifkan konektivitas ujung ke ujung.
+- Jelaskan bagaimana ARP dan ND memungkinkan komunikasi di jaringan area lokal.
+- Menerapkan pengaturan awal pada router dan perangkat akhir.
+- Hitung skema subnetting IPv4 untuk membagi jaringan Anda secara efisien.
+- Menerapkan skema pengalamatan IPv6.
+- Gunakan berbagai alat untuk menguji konektivitas jaringan.
+- pengoperasian protokol lapisan transport dalam mendukung komunikasi ujung ke ujung.
+- Jelaskan pengoperasian lapisan aplikasi dalam memberikan dukungan untuk aplikasi pengguna akhir.
+- Konfigurasikan sakelar dan router dengan fitur pengerasan perangkat untuk meningkatkan keamanan.
+- Pecahkan masalah konektivitas di jaringan kecil.
+- Terakhir diubah: Senin, 10 Desember 2018, 17.07
+
 Doload Trace.8.0
 
 CISCO SG220
