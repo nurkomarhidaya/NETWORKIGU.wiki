@@ -1,3 +1,5 @@
+https://www.calculator.net/ip-subnet-calculator.html?cclass=any&csubnet=27&cip=192.168.10.0&ctype=ipv4&printit=0&x=18&y=3
+
 CISCO SG220
  Default ip : 192.168.1.254 ( 192.168.11.254 ) Meja
  Default ip : 192.168.1.254 ( 192.168.11.253 ) R Server
